@@ -37,6 +37,14 @@ assignments:
       statt als Zahl an jeder Stelle zu stehen.
     needs: [constant]
     fallback: "Welchen Vorteil hat es, dass der Wert in {code} einen Namen hat und nicht verändert werden kann?"
+  - id: variables-predict-passes
+    level: 3
+    task: >-
+      Lass vorhersagen, welchen Wert diese Variable nach dem zweiten Durchlauf von loop() hat, und lass den
+      Weg dorthin Durchlauf für Durchlauf beschreiben: welche Anweisung sie ändert und wann. Nenne den Namen
+      wörtlich, aber nicht den Wert. Fordere zur Prüfung im Simulator auf.
+    needs: [variable, state]
+    fallback: "Welchen Wert hat {name} nach dem zweiten Durchlauf von loop(), und welche Anweisung ändert ihn dabei? Prüfe es im Simulator."
   - id: variables-predict-value
     level: 3
     task: >-
