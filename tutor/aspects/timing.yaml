@@ -10,6 +10,7 @@ assignments:
     task: >-
       Lass benennen, wie lange dieser Aufruf dauert, in einer alltäglichen Einheit. Nenne den Aufruf wörtlich,
       aber nicht die umgerechnete Dauer.
+    needs: [duration]
     fallback: "Betrachte den Aufruf {code} in {function}: Wie lange dauert er, in Sekunden ausgedrückt?"
   - id: timing-find-position
     level: 1
