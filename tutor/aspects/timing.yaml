@@ -10,6 +10,7 @@ assignments:
     task: >-
       Lass benennen, wie lange dieser Aufruf dauert, in einer alltäglichen Einheit. Nenne den Aufruf wörtlich,
       aber nicht die umgerechnete Dauer.
+    needs: [duration]
     fallback: "Betrachte den Aufruf {code} in {function}: Wie lange dauert er, in Sekunden ausgedrückt?"
   - id: timing-find-position
     level: 1
@@ -33,6 +34,7 @@ assignments:
       Nenne ein konkretes Ereignis im Simulator, das während dieses Aufrufs eintritt (zum Beispiel ein Tastendruck
       oder ein geänderter Reglerwert), und lass vorhersagen, wann der Sketch frühestens darauf reagiert.
       Fordere zur Prüfung im Simulator auf.
+    needs: [duration]
     fallback: "Du änderst im Simulator eine Eingabe, kurz nachdem der Aufruf {code} in {function} begonnen hat: Wann reagiert der Sketch frühestens darauf?"
   - id: timing-predict-cycle
     level: 3
