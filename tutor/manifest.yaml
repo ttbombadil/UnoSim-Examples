@@ -29,7 +29,7 @@ aspects:
     sha256: 3444266ba94ead4e4ca158438584300535a6bc385679c4c2c46487e95ec0e8f7
   - id: timing
     path: tutor/aspects/timing.yaml
-    sha256: 741097d1756d34b3c67c9df116a84e0a08857b829adc5e3f5c4f0a056aacd2b8
+    sha256: 95c288f466c522ec69ff38cbc4f234d187c879725382ec242f47861254db9899
   - id: expressions
     path: tutor/aspects/expressions.yaml
     sha256: be5d1781d834ff056e6f9f26b31523f28f7dc30d6007a0282d74a8db00417369
