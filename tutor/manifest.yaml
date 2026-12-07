@@ -20,7 +20,7 @@ aspects:
     sha256: 6cd4631cfebbfe9756e53b844a689f67a64baf92f9f5504825d678adf72f9f10
   - id: variables
     path: tutor/aspects/variables.yaml
-    sha256: 91f2e25434d640a14dbdb75f5bd2385d9d4368a9247a20e252175c91631ccb3d
+    sha256: 50db05257358ab26011594352421cc776b16ea1c9f7525ecf4b9877361a4a027
   - id: pins
     path: tutor/aspects/pins.yaml
     sha256: bd2fc857e664aee376c2e90641e74ab4a245d16d9a0e873f0e5732cf097bda96
