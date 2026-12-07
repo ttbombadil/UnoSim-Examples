@@ -182,11 +182,11 @@ corrects a rating that contradicts it.
   no URL.
 
 **Compatibility.** Schema 3 needs an UnoSim with LearningQuestions 3.10
-support. The aspect files use the site features `duration` and `state`, which need
-UnoSim `v2.0.0-beta.3`. `.unosim-compatible-commit` names the validator commit
-that CI uses. Deploy this UnoSim version or a compatible
-successor before serving Course Content with schema 3. An older UnoSim
-rejects the whole Tutor bundle, so all Course Content questions would be lost.
+support, and the aspect files use the site features `duration` and `state`,
+which need UnoSim `v2.0.0-beta.3`. Deploy that version or a compatible
+successor before serving this Course Content. An older UnoSim rejects the
+whole Tutor bundle, so all Course Content questions would be lost.
+`.unosim-compatible-commit` names the validator commit that CI uses.
 
 ### Deterministic Tutor quality gate
 
