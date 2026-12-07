@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out Course Content
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           path: course-content
 
@@ -31,14 +31,14 @@ jobs:
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
 
       - name: Check out compatible UnoSim validator
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: MoDevIO/UnoSim
           ref: ${{ steps.unosim-version.outputs.ref }}
           path: unosim
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version-file: unosim/.nvmrc
           cache: npm
