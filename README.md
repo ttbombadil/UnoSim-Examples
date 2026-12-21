@@ -188,6 +188,15 @@ successor before serving this Course Content. An older UnoSim rejects the
 whole Tutor bundle, so all Course Content questions would be lost.
 `.unosim-compatible-commit` names the validator commit that CI uses.
 
+**Model list.** `tutor/models.yaml` decides which models the Tutor's
+**Automatic** may use on every server that takes this repository as its
+default source (UnoSim ADR 0012, Course Content 7.2). Mark a model `approved`
+only after it passed the live comparison (LearningQuestions TUT-07) and name
+that run in `check`; `fallback` models are substitutes used only when no
+approved model is offered. Update the `sha256` in `tutor/manifest.yaml` with
+every change. An UnoSim without Course Content 7.2 rejects the `models` entry
+and with it the whole Tutor bundle.
+
 ### Deterministic Tutor quality gate
 
 `tutor/quality-cases.yaml` contains small positive and negative activation
