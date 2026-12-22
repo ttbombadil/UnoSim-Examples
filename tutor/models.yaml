@@ -1,0 +1,23 @@
+# Models the UnoSim Tutor may use for "Automatic" (UnoSim ADR 0012,
+# Course Content 7.2). Whoever merges here approves models for every user of
+# a server that uses this repository as its default source.
+#
+# approved: passed the subject-matter live comparison (LearningQuestions
+#           TUT-07); `check` names that run. Used first, in this order.
+# fallback: not compared; used only when no approved model is offered.
+# excluded: never used.
+schemaVersion: 1
+models:
+  - model: openai-gpt-5.6-luna
+    tier: approved
+    temperature: 1
+    check:
+      date: 2026-12-20
+      reference: TUT-07 live comparison after the KI:connect update (docs/INSTALL_SERVER.md)
+  # GPT-5.6 family as substitutes; KI:connect spells the IDs both ways.
+  - model: openai-gpt-5.6-*
+    tier: fallback
+    temperature: 1
+  - model: openai-gpt5.6-*
+    tier: fallback
+    temperature: 1
