@@ -4,20 +4,38 @@
 #
 # approved: passed the subject-matter live comparison (LearningQuestions
 #           TUT-07); `check` names that run. Used first, in this order.
-# fallback: not compared; used only when no approved model is offered.
+# fallback: not compared, or compared without a pass; used only when no
+#           approved model is offered.
 # excluded: never used.
-schemaVersion: 1
-models:
-  - model: openai-gpt-5.6-luna
-    tier: approved
-    temperature: 1
-    check:
-      date: 2026-12-20
-      reference: TUT-07 live comparison after the KI:connect update (docs/INSTALL_SERVER.md)
-  # GPT-5.6 family as substitutes; KI:connect spells the IDs both ways.
-  - model: openai-gpt-5.6-*
-    tier: fallback
-    temperature: 1
-  - model: openai-gpt5.6-*
-    tier: fallback
-    temperature: 1
+# recommend: shown to learners as a recommendation with this name and hint
+#           (UnoSim ADR 0014). An approval holds for one provider only.
+schemaVersion: 2
+providers:
+  kiconnect:
+    - model: openai-gpt-5.6-luna
+      tier: approved
+      temperature: 1
+      check:
+        date: 2026-12-20
+        reference: TUT-07 live comparison after the KI:connect update (docs/INSTALL_SERVER.md)
+    # GPT-5.6 family as substitutes; KI:connect spells the IDs both ways.
+    - model: openai-gpt-5.6-*
+      tier: fallback
+      temperature: 1
+    - model: openai-gpt5.6-*
+      tier: fallback
+      temperature: 1
+  openrouter:
+    - model: google/gemini-3.8-flash
+      tier: approved
+      check:
+        date: 2026-12-23
+        reference: TUT-07 live comparison through OpenRouter, verdict pass (docs/INSTALL_SERVER.md)
+      recommend:
+        name: Gemini 3.8 Flash
+    # Verdict warn in the same comparison, so a substitute and not approved.
+    - model: openai/gpt-6-luna
+      tier: fallback
+      recommend:
+        name: GPT-6 Luna
+        hint: fast

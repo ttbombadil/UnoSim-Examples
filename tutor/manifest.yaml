@@ -44,4 +44,4 @@ aspects:
     sha256: 8a158da8edd35fe9ab9af116097962c1eae5da9f7f8b49b24b9e95f735988bb4
 models:
   path: tutor/models.yaml
-  sha256: "47b770448bf8e4642c04a1d70dc85ecb8339dd4ec824f70e8091d0bae64169bd"
+  sha256: "6a0348eb80d2ea6ff186cb748afbf4853d32eb0fa16e795da20a452236359a96"

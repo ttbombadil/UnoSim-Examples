@@ -193,8 +193,11 @@ whole Tutor bundle, so all Course Content questions would be lost.
 default source (UnoSim ADR 0012, Course Content 7.2). Mark a model `approved`
 only after it passed the live comparison (LearningQuestions TUT-07) and name
 that run in `check`; `fallback` models are substitutes used only when no
-approved model is offered. Update the `sha256` in `tutor/manifest.yaml` with
-every change. An UnoSim without Course Content 7.2 rejects the `models` entry
+approved model is offered. Schema version 2 keeps one list per provider, and
+an approval holds for that provider only; `recommend` shows a model to learners
+with a name and an optional hint (UnoSim ADR 0014). Version 2 needs an UnoSim
+that contains the commit in `.unosim-compatible-commit`. Update the `sha256`
+in `tutor/manifest.yaml` with every change. An UnoSim without Course Content 7.2 rejects the `models` entry
 and with it the whole Tutor bundle.
 
 ### Deterministic Tutor quality gate
